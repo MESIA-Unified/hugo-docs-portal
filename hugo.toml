@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Face Search API Docs Portal"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Quick-start docs, plus live widgets to see what the service does."
